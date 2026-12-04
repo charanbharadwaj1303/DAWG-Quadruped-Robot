@@ -1,5 +1,7 @@
 # DAWG Quadruped Robot
 
+![DAWG Quadruped Robot diagram](docs/images/example-flow.svg)
+
 **Autonomous robotics and embedded control**
 
 A quadruped robotics project. The available project summary identifies autonomous robotics as its focus.
@@ -31,3 +33,5 @@ Uses only the Python standard library. Tests check example behaviour with synthe
 Actual hardware, joint limits, gait implementation, ROS configuration, and individual contributions are not established by the retrieved material.
 
 No experimental measurements, simulation plots, research achievements, or hardware performance claims are supplied. Individual contributions and collaborator credits require original records.
+
+See the [reproduction and evidence guide](docs/REPRODUCTION.md) and [validation record](docs/VALIDATION.md).
